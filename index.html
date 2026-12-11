@@ -214,6 +214,17 @@
   .src span{color:var(--ink-2)}
   .fine{margin-top:18px;color:var(--ink-2);font-size:.84rem;line-height:1.6;max-width:70ch}
   .hidden{display:none !important}
+
+  /* Filtros compactos en móvil: cada fila una sola línea con desplazamiento horizontal */
+  @media (max-width:640px){
+    .filters{padding:8px 0 7px;margin-top:18px}
+    .filters .wrap{gap:7px}
+    .f-row{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+    .f-row::-webkit-scrollbar{display:none}
+    .f-row .f-label{flex:none}
+    .chip{padding:6px 11px;font-size:.8rem;min-height:2rem;border-width:1px;flex:none}
+    .count-line{font-size:.8rem}
+  }
 </style>
 </head>
 <body>
